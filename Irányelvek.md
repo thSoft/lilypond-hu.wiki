@@ -16,15 +16,20 @@ Az egyes alternatívák megvitatását a levlistán végezzük.
     * gerenda
   * beat
     * ütés
+  * bracket
+    * összekapcsoló
   * extender line (dalszövegben)
   * fret diagram
     * akkordábra
+  * key signature
+    * előjegyzés
   * laissez vibrer slur
     * kihangzóív
   * lead sheet
     * prímstimmt - sese
-  * key signature
-    * előjegyzés
+    * lókotta - thsoft
+  * melismata
+    * melizma
   * multimeasure rest
     * többütemes szünet
   * phrasing slur
@@ -43,6 +48,8 @@ Az egyes alternatívák megvitatását a levlistán végezzük.
     * n-ola - thsoft
     * igazából (ritmus)szorzóról van szó. du+plus: kétszeres, kétszer annyi, ez a szó latin eredete - sas
       * hmm, az etimológia szerintem inkább [innen](http://en.wikipedia.org/wiki/Tuplet) jön - thsoft
+  * verse
+    * versszak
   * voice
     * szólam - sas, fodber
     * a megfelelő LilyPond kontextus jelentése specifikusan: kottasoron belüli szólam - thsoft
